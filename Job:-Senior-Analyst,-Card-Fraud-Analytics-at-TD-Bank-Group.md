@@ -98,11 +98,11 @@ The role of [Senior Analyst](http://www.efinancialcareers.co.uk/jobs-Canada-Mark
 
 #LI-SK2 
 
-**Inclusiveness **
+**Inclusiveness**
 
 At TD, we are committed to fostering an inclusive, accessible environment, where all employees and customers feel valued, respected and supported. We are dedicated to building a workforce that reflects the diversity of our customers and communities in which we live and serve. If you require an accommodation for the recruitment/interview process (including alternate formats of materials, or accessible meeting rooms or other accommodation), please let us know and we will work with you to meet your needs. 
 
-****Province/State (Primary)** 
+**Province/State (Primary)** 
 
 Ontario 
 
